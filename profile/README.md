@@ -6,6 +6,8 @@
 
 **No card required. Full AI quality on the free tier.**
 
+**Open-Source Resources (8 Languages):** **[Prompt Library](https://github.com/goodesign-io/interior-design-prompts)** · **[Before & After Showcase](https://github.com/goodesign-io/ai-room-redesign-showcase)** · **[Awesome AI Virtual Staging](https://github.com/goodesign-io/awesome-ai-virtual-staging)**
+
 ---
 
 **Languages / 言語 / Sprachen / Langues / Idiomas / 언어 / اللغات:** [English](#english) · [中文](#%E4%B8%AD%E6%96%87) · [日本語](#%E6%97%A5%E6%9C%AC%E8%AA%9E) · [Deutsch](#deutsch) · [Français](#fran%C3%A7ais) · [Español](#espa%C3%B1ol) · [한국어](#%ED%95%9C%EA%B5%AD%EC%96%B4) · [العربية](#%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9)
@@ -47,28 +49,26 @@ Redesign any room from one photo with AI — virtual staging, restyles, and reno
 
 上传照片、选择风格或直接用话描述，约一分钟得到写实改造图——墙体、窗户与格局保持不动。
 
-- [已布置房间改造](https://www.goodesign.io/redesign-furnished-rooms)
-- [虚拟布置陈设](https://www.goodesign.io/virtual-staging)
-- [添加家具](https://www.goodesign.io/add-furniture-objects)
-- [替换家具](https://www.goodesign.io/swap-furniture-objects)
-- [家具翻新](https://www.goodesign.io/furniture-facelift)
-- [表面材质换新](https://www.goodesign.io/restyle-surfaces)
-- [墙面换色](https://www.goodesign.io/repaint-wall)
-- [室内翻新](https://www.goodesign.io/interior-home-renovation)
-- [清空空间](https://www.goodesign.io/empty-your-space)
-- [外立面效果图](https://www.goodesign.io/render-exterior-structures)
-- [草坪替换](https://www.goodesign.io/lawn-replacement)
-- [白天转黄昏](https://www.goodesign.io/day-to-dusk)
-- [天空替换](https://www.goodesign.io/sky-replacement)
-- [季节切换](https://www.goodesign.io/seasonal-reset)
-- [添加泳池](https://www.goodesign.io/add-pool)
-- [节日布置](https://www.goodesign.io/festive-flip)
-- [物品移除](https://www.goodesign.io/object-removal)
-- [图片增强](https://www.goodesign.io/image-enhancement)
-- [图片高清放大](https://www.goodesign.io/image-upscale)
-- [AI 产品场景图](https://www.goodesign.io/product-scenes)
-
-_*中文版站页尚未上线，以上链接指向英文页。*
+- [已布置房间改造](https://www.goodesign.io/zh/redesign-furnished-rooms)
+- [虚拟布置陈设](https://www.goodesign.io/zh/virtual-staging)
+- [添加家具](https://www.goodesign.io/zh/add-furniture-objects)
+- [替换家具](https://www.goodesign.io/zh/swap-furniture-objects)
+- [家具翻新](https://www.goodesign.io/zh/furniture-facelift)
+- [表面材质换新](https://www.goodesign.io/zh/restyle-surfaces)
+- [墙面换色](https://www.goodesign.io/zh/repaint-wall)
+- [室内翻新](https://www.goodesign.io/zh/interior-home-renovation)
+- [清空空间](https://www.goodesign.io/zh/empty-your-space)
+- [外立面效果图](https://www.goodesign.io/zh/render-exterior-structures)
+- [草坪替换](https://www.goodesign.io/zh/lawn-replacement)
+- [白天转黄昏](https://www.goodesign.io/zh/day-to-dusk)
+- [天空替换](https://www.goodesign.io/zh/sky-replacement)
+- [季节切换](https://www.goodesign.io/zh/seasonal-reset)
+- [添加泳池](https://www.goodesign.io/zh/add-pool)
+- [节日布置](https://www.goodesign.io/zh/festive-flip)
+- [物品移除](https://www.goodesign.io/zh/object-removal)
+- [图片增强](https://www.goodesign.io/zh/image-enhancement)
+- [图片高清放大](https://www.goodesign.io/zh/image-upscale)
+- [AI 产品场景图](https://www.goodesign.io/zh/product-scenes)
 
 ---
 
