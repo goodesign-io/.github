@@ -1,12 +1,14 @@
-# Goodesign
+# Goodesign AI
 
-**AI interior design & virtual staging — 20 live tools, one engine.**
+**AI interior design & virtual staging — 21 live tools, one engine.**
 
-🌐 **[goodesign.io](https://goodesign.io)** · [Pricing](https://www.goodesign.io/pricing) · [Start free](https://www.goodesign.io/sign-up)
+🌐 **[www.goodesign.io](https://www.goodesign.io)** · [Pricing](https://www.goodesign.io/pricing) · [Free AB 723 Tool](https://www.goodesign.io/ab-723-compliance-tool) · [Start free](https://www.goodesign.io/sign-up)
 
 **No card required. Full AI quality on the free tier.**
 
-**Open-Source Resources (8 Languages):** **[Prompt Library](https://github.com/goodesign-io/interior-design-prompts)** · **[Before & After Showcase](https://github.com/goodesign-io/ai-room-redesign-showcase)** · **[Awesome AI Virtual Staging](https://github.com/goodesign-io/awesome-ai-virtual-staging)**
+**Open-Source Resources (8 Languages):** **[Prompt Library](https://github.com/goodesign-io/interior-design-prompts)** · **[Before & After Showcase](https://github.com/goodesign-io/ai-room-redesign-showcase)** · **[Awesome AI Virtual Staging](https://github.com/goodesign-io/awesome-ai-virtual-staging)** · **[MCP Server (`goodesign-mcp`)](https://github.com/showhoo/goodesign-mcp)**
+
+*Operated by Henan Showhoo Industrial Co., Ltd. (Ruzhou, Pingdingshan, Henan, China). Goodesign AI (`goodesign.io`) is not affiliated with Anita Goodesign (embroidery), GOODesign (Seoul), or GooDesign (`goodesign.ca`, Halifax).*
 
 ---
 
@@ -262,15 +264,16 @@ Sube una foto, elige un estilo o describe lo que quieres y obtén un rediseño f
 
 **Pricing** — 1 credit = 1 image. You pay for renders, never for features.
 
-| Plan | Price | Credits |
-|---|---|---|
-| Free | $0 | 5 credits on signup |
-| Essential | $14/mo | 30 images/mo |
-| **Pro** | **$29/mo** | **200 images/mo** |
-| Advanced | $49/mo | 500 images/mo |
-| Agency | $99/mo | 1200 images/mo |
+| Plan | Price | Credits | Per image |
+|---|---|---|---|
+| Free | $0 | 5 credits on signup (after email verification) | Free |
+| Essential | $14/mo | 30 images/mo | $0.47 |
+| **Pro** | **$29/mo** | **200 images/mo** | **$0.145** |
+| Advanced | $49/mo | 500 images/mo | $0.098 |
+| Agency | $99/mo | 1,200 images/mo | $0.0825 |
+| Retouch Pack (one-time) | $19 once | 100 permanent credits | $0.19 (never expires) |
 
-Every plan includes all 20 live tools and high-resolution downloads. Monthly billing, cancel anytime.
+Every plan includes all **21 live tools** (19 room workflows + [AI Product Scenes](https://www.goodesign.io/product-scenes) + [Retouch Studio](https://www.goodesign.io/retouch) unlocked on Pro+ or Retouch Pack; Free/Essential get 2 retouch trials), **31 style guides** (34 Studio presets), **136 Knowledge Hub guides**, and high-resolution downloads across **8 locales (1,062 indexable canonical URLs)**. Monthly billing, cancel anytime.
 
 ---
 
